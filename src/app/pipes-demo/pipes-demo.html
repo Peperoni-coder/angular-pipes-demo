@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel = "stylesheet" href = "pipes-demo.css">
+  <title>Angular Pipes Demo</title>
+</head>
+    <body>
+      <div class="container">
+        <h1>Chin, Yuan Carlo M.</h1>
+
+        <div>
+          Today's date :- {{presentDate}}
+        </div>
+
+        <div>
+          Today's date :- {{presentDate | date }}
+        </div>
+
+        <h2>Date Pipe</h2>
+        <div>
+          This is a short date :- {{ presentDate | date:'shortDate' }} <br/>
+          This line shows the full date :- {{ presentDate | date:'fullDate' }} <br/>
+          This will show a formatted date :- {{ presentDate | date:'M/dd/yyyy' }} <br/>
+          This indicates the hours and minutes :- {{ presentDate | date:'h:mm' }}
+        </div>
+
+        <h2>Chained pipes</h2>
+        <div>
+          Date with uppercase = {{ presentDate | date:'fullDate' | uppercase }} <br/>
+          Date with lowercase = {{ presentDate | date:'mediumDate' | lowercase }}
+        </div>
+
+        <h2>Async Pipe</h2>
+        <div>
+          Seconds changing in Time: {{ time$ | async | date:'mediumTime' }}
+        </div>
+
+        <h2>Currency Pipe</h2>
+        <p>{{ price | currency }}</p>
+        <p>{{ price | currency:'INR' }}</p>
+        <p>{{ price | currency:'USD':'symbol' }}</p>
+
+        <h2>Slice Pipe</h2>
+        <p>Start index (2): {{ Fruits | slice:2 }}</p>
+        <p>Start & End (1:4): {{ Fruits | slice:1:4 }}</p>
+        <p>Negative index (-2): {{ Fruits | slice:-2 }}</p>
+        <p>Negative start & end (-4:-2): {{ Fruits | slice:-4:-2 }}</p>
+
+        <h2>Decimal Pipe</h2>
+        <div style="text-align:center">
+          <p>Apply formatting:- {{ decimalNum1 | number:'3.1' }}</p>
+          <p>Apply formatting:- {{ decimalNum1 | number:'2.1-4' }}</p>
+        </div>
+
+        <h2>Percent Pipe</h2>
+        <p>{{ percentage | percent }}</p>
+        <p>{{ percentage | percent:'1.2-2' }}</p>
+
+        <h2>UpperCase & LowerCase Pipe</h2>
+        <p>{{ username | uppercase }}</p>
+        <p>{{ username | lowercase }}</p>
+
+        <h2>Title Case Pipe</h2>
+        <p>{{ course | titlecase }}</p>
+      </div>
+    </body>
+</html>

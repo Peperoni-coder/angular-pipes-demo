@@ -1,0 +1,61 @@
+/* Reset and Base Styles */
+body {
+  background-color: #ffffff; /* Pure white background */
+  color: #000000;           /* Pure black text */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 800px;
+  border: 2px solid #000000;
+  padding: 40px;
+  background-color: #ffffff;
+}
+
+/* Typography */
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border-bottom: 4px solid #000000;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  background-color: #000000; /* Black background for headers */
+  color: #ffffff;           /* White text for headers */
+  padding: 10px 15px;
+  font-size: 1.2rem;
+  margin-top: 40px;
+  text-transform: uppercase;
+}
+
+/* Content Layout */
+div, p {
+  padding: 10px 0;
+  border-bottom: 1px solid #eeeeee; /* Very light separator */
+}
+
+/* Specific styling for data values */
+p, div {
+  font-weight: 400;
+}
+
+/* Async Pipe Special Styling */
+h2 + div {
+  font-family: 'Courier New', Courier, monospace; /* Monospaced for the timer */
+}
+
+/* Centering the decimal section as requested in your HTML */
+div[style*="text-align:center"] {
+  border: 1px dashed #000000;
+  margin: 10px 0;
+  background-color: #fafafa;
+}
